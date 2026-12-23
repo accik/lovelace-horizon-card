@@ -82,8 +82,14 @@ Installation via HACS is recommended, but a manual setup is supported.
 
 ### Using UI
 
+> [!NOTE]
+> The visual editor is currently only available in **pre-release** versions of the card. On the
+> latest stable release (which HACS installs by default), the card opens in the YAML editor
+> instead — that is expected, not an error. See [Using YAML](#using-yaml) below, or switch to a
+> pre-release version in HACS to try the editor today.
+
 1. Access your dashboard, enter edit mode, and click on **Add card**. You should be able to find **Custom: Horizon Card** in the list.
-2. The card opens in its visual editor, where every option is available as a form control (see [Visual editor](#visual-editor) below). You can switch to **Show code editor** for raw YAML at any time.
+2. On pre-release versions, the card opens in its visual editor, where every option is available as a form control (see [Visual editor](#visual-editor) below). On stable releases, use **Show code editor** for raw YAML. You can switch between the two at any time.
 
 > Note: If **Custom: Horizon Card** doesn't appear, clear the cache and reload the page.
 
@@ -97,7 +103,8 @@ Installation via HACS is recommended, but a manual setup is supported.
 
 ### Visual editor
 
-The card ships with a full visual editor. After adding it from the dashboard UI, every option below
+Pre-release versions of the card ship with a full visual editor (stable releases are configured
+via YAML). After adding it from the dashboard UI, every option below
 is available as a form control, with the less common ones grouped into collapsible **Fields**,
 **Advanced**, **Location and format** and **Debug** sections. Prefer YAML? Use **Show code editor** in
 the same dialog; the two are interchangeable. The editor writes the same config keys documented
